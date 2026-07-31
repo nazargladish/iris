@@ -1,0 +1,32 @@
+{
+  "": {
+    "dependencies": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/iris.d",
+    "object": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/iris.o",
+    "swift-dependencies": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/master.swiftdeps"
+  },
+  "/Users/koristuvac/Desktop/iris/Sources/AppDelegate.swift": {
+    "object": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/AppDelegate.swiftdeps"
+  },
+  "/Users/koristuvac/Desktop/iris/Sources/IrisTrayView.swift": {
+    "object": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/IrisTrayView.swift.o",
+    "swiftmodule": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/IrisTrayView~partial.swiftmodule",
+    "swift-dependencies": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/IrisTrayView.swiftdeps"
+  },
+  "/Users/koristuvac/Desktop/iris/Sources/MainWindowController.swift": {
+    "object": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/MainWindowController.swift.o",
+    "swiftmodule": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/MainWindowController~partial.swiftmodule",
+    "swift-dependencies": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/MainWindowController.swiftdeps"
+  },
+  "/Users/koristuvac/Desktop/iris/Sources/TerminalView.swift": {
+    "object": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/TerminalView.swift.o",
+    "swiftmodule": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/TerminalView~partial.swiftmodule",
+    "swift-dependencies": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/TerminalView.swiftdeps"
+  },
+  "/Users/koristuvac/Desktop/iris/Sources/main.swift": {
+    "object": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/main.swift.o",
+    "swiftmodule": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/iris.build/main.swiftdeps"
+  }
+}

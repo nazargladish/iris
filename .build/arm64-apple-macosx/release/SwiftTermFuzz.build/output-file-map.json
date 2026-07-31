@@ -1,0 +1,12 @@
+{
+  "": {
+    "dependencies": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/SwiftTermFuzz.build/SwiftTermFuzz.d",
+    "object": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/SwiftTermFuzz.build/SwiftTermFuzz.o",
+    "swift-dependencies": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/SwiftTermFuzz.build/master.swiftdeps"
+  },
+  "/Users/koristuvac/Desktop/iris/.build/checkouts/SwiftTerm/Sources/SwiftTermFuzz/main.swift": {
+    "object": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/SwiftTermFuzz.build/main.swift.o",
+    "swiftmodule": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/SwiftTermFuzz.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/SwiftTermFuzz.build/main.swiftdeps"
+  }
+}

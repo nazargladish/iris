@@ -1,0 +1,4 @@
+module SwiftTerm {
+    header "/Users/koristuvac/Desktop/iris/.build/arm64-apple-macosx/release/SwiftTerm.build/SwiftTerm-Swift.h"
+    requires objc
+}

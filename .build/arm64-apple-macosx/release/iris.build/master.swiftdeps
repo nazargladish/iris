@@ -1,0 +1,10 @@
+version: "Apple Swift version 6.0.3 (swiftlang-6.0.3.1.10 clang-1600.0.30.1)"
+options: "269751084ab52ead368178f296465e65be9baee92738f915f8f4dea2526e268a"
+build_start_time: [1785459277, 902773000]
+build_end_time: [1785459279, 397184000]
+inputs:
+  "/Users/koristuvac/Desktop/iris/Sources/AppDelegate.swift": [1785459220, 921838736]
+  "/Users/koristuvac/Desktop/iris/Sources/IrisTrayView.swift": [1785459215, 489431969]
+  "/Users/koristuvac/Desktop/iris/Sources/MainWindowController.swift": [1785459270, 886392963]
+  "/Users/koristuvac/Desktop/iris/Sources/TerminalView.swift": [1785459259, 519412472]
+  "/Users/koristuvac/Desktop/iris/Sources/main.swift": [1785288885, 255920507]
